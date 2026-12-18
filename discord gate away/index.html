@@ -1,0 +1,228 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discord Gateway - Your World. Your Community. Discover and join a global Discord community for gaming, AI, friendship, and more.">
+  <title>Discord Gateway | Your World. Your Community.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated background glow -->
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#home" aria-label="Discord Gateway home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" role="img">
+            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+          </svg>
+        </span>
+        <span class="brand-text">DISCORD <span class="accent">GATEWAY</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#features">What We Offer</a>
+        <a class="nav-link" href="#community">Community</a>
+        <a class="btn btn-small btn-primary js-discord-link" href="YOUR_DISCORD_INVITE_LINK" target="_blank" rel="noopener noreferrer">Join Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-inner container">
+        <p class="eyebrow reveal">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          A global community awaits
+        </p>
+
+        <h1 class="hero-title reveal">
+          <span class="hero-title-top">DISCORD</span>
+          <span class="hero-title-bottom">GATEWAY</span>
+        </h1>
+
+        <p class="slogan reveal">"Your World. Your Community."</p>
+
+        <p class="hero-text reveal">
+          Step into a place where gamers, creators, AI explorers, and friends from every corner of the world
+          come together. This is more than a server &mdash; it's your gateway to something bigger.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary btn-large js-discord-link" href="YOUR_DISCORD_INVITE_LINK" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+            </svg>
+            <span>JOIN OUR DISCORD</span>
+          </a>
+          <a class="btn btn-ghost" href="#about">Learn More</a>
+        </div>
+
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <span class="stat-icon" aria-hidden="true">&#127758;</span>
+            <span class="stat-text">Worldwide</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-icon" aria-hidden="true">&#127918;</span>
+            <span class="stat-text">Gaming</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-icon" aria-hidden="true">&#129302;</span>
+            <span class="stat-text">AI &amp; Tech</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-icon" aria-hidden="true">&#129309;</span>
+            <span class="stat-text">Real Friends</span>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#about" aria-label="Scroll down">
+        <span>Scroll</span>
+        <span class="scroll-arrow" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- About / What the community offers -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>What is Discord Gateway?</p>
+          <h2 class="section-title">A place where <span class="gradient-text">you belong</span></h2>
+          <p class="section-subtitle">
+            Discord Gateway is a welcoming community built for people everywhere. Whether you want to play,
+            learn, chat, or just hang out, you'll find your space here.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <div class="about-icon" aria-hidden="true">&#128172;</div>
+            <h3>Chill Conversations</h3>
+            <p>Active chats, fun topics, and a friendly vibe where everyone feels heard.</p>
+          </div>
+          <div class="about-card reveal">
+            <div class="about-icon" aria-hidden="true">&#127881;</div>
+            <h3>Events &amp; Activities</h3>
+            <p>Game nights, community events, and exciting moments to share together.</p>
+          </div>
+          <div class="about-card reveal">
+            <div class="about-icon" aria-hidden="true">&#128737;</div>
+            <h3>Safe &amp; Welcoming</h3>
+            <p>A respectful, positive space where people from all backgrounds are welcome.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features / What we offer -->
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>What we offer</p>
+          <h2 class="section-title">Something for <span class="gradient-text">everyone</span></h2>
+          <p class="section-subtitle">
+            No matter what you're into, there's a corner of our community waiting for you.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon-wrap">
+              <span class="feature-icon" aria-hidden="true">&#127918;</span>
+            </div>
+            <h3>Gaming</h3>
+            <p>Squad up, share clips, find teammates, and talk about the games you love. From casual to competitive, every gamer has a home here.</p>
+            <span class="feature-tag">Play together</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon-wrap">
+              <span class="feature-icon" aria-hidden="true">&#129302;</span>
+            </div>
+            <h3>AI &amp; Tech</h3>
+            <p>Explore the future with people who love AI, coding, and new technology. Share ideas, learn new things, and build cool stuff together.</p>
+            <span class="feature-tag">Learn &amp; create</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon-wrap">
+              <span class="feature-icon" aria-hidden="true">&#129309;</span>
+            </div>
+            <h3>Friendship</h3>
+            <p>Meet genuine people, make real connections, and be part of a group that actually cares. Good vibes and great friendships start here.</p>
+            <span class="feature-tag">Connect</span>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon-wrap">
+              <span class="feature-icon" aria-hidden="true">&#127758;</span>
+            </div>
+            <h3>Worldwide Community</h3>
+            <p>Connect with people from around the globe. Different cultures, one community, all brought together in one welcoming place.</p>
+            <span class="feature-tag">Global family</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community / CTA banner -->
+    <section class="section community-section" id="community">
+      <div class="container">
+        <div class="community-card reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Join the gateway</p>
+          <h2 class="section-title">Your next community is <span class="gradient-text">one click away</span></h2>
+          <p class="section-subtitle">
+            Don't just browse &mdash; be part of it. Click below and step into Discord Gateway.
+            New friends, fun moments, and a world of community are waiting for you.
+          </p>
+          <a class="btn btn-primary btn-large js-discord-link" href="YOUR_DISCORD_INVITE_LINK" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+            </svg>
+            <span>JOIN OUR DISCORD</span>
+          </a>
+          <p class="community-note">Free to join &bull; Everyone welcome &bull; Worldwide</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" role="img">
+            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+          </svg>
+        </span>
+        <span class="footer-name">DISCORD GATEWAY</span>
+      </div>
+      <p class="footer-slogan">"Your World. Your Community."</p>
+      <p class="footer-copy">&copy; <span id="year"></span> Discord Gateway. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">&#8593;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
